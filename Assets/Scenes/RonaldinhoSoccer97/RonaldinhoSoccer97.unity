@@ -172,7 +172,7 @@ MonoBehaviour:
       Data2: 1306795116
       Data3: -754948697
       Data4: 5031782
-    Path: event:/backgroundSingleEvent/Miku
+    Path: event:/Miku
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
@@ -463,7 +463,7 @@ MonoBehaviour:
       Data2: 1117132070
       Data3: 2131021498
       Data4: 493849897
-    Path: event:/BackgroundSingleEvent/Space
+    Path: event:/Space
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
@@ -1160,7 +1160,7 @@ MonoBehaviour:
       Data2: 1089595344
       Data3: -1956301944
       Data4: -1782596154
-    Path: event:/BackgroundSingleEvent/atmosphereBreak
+    Path: event:/AtmosphereBreak
   Event: 
   EventPlayTrigger: 3
   EventStopTrigger: 4
@@ -4579,7 +4579,7 @@ MonoBehaviour:
       Data2: 1302934717
       Data3: 1336872355
       Data4: 2055057744
-    Path: event:/BackgroundSingleEvent/Birds
+    Path: event:/Birds
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
@@ -6702,9 +6702,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BallFmodAudio
   listener: {fileID: 33034275}
+  minYSpeedToFly: 0.5
   minYSpeedToRustle: 0.15
   minHeightToRustle: 0.05
   minXSpeedToRustle: 0.15
+  minBounceVolume: 0.6
   fullBounceVolumeImpactSpeed: 10
   fullRustlingVolumeSpeed: 7
 --- !u!1 &1622868234
