@@ -16,11 +16,26 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{06e2a1d2-7b2e-40d0-9363-713c608657ad}">
 		<relationship name="effects">
+			<destination>{980836f3-6ad0-461d-81bb-de491ad92a21}</destination>
 			<destination>{89d98b4f-b9f6-4de2-b642-9864c4874379}</destination>
 			<destination>{a7983cf5-a164-4cfa-abee-9e1a721233c9}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{ad30e558-cffa-476d-a02a-e3b29adfb02f}" />
+	<object class="CompressorEffect" id="{980836f3-6ad0-461d-81bb-de491ad92a21}">
+		<property name="threshold">
+			<value>-20</value>
+		</property>
+		<property name="ratio">
+			<value>3.5</value>
+		</property>
+		<property name="releaseTime">
+			<value>300</value>
+		</property>
+		<relationship name="sidechains">
+			<destination>{9cf6ceff-5e3b-472a-9547-9b539fa9ce71}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusFader" id="{89d98b4f-b9f6-4de2-b642-9864c4874379}" />
 	<object class="MixerSend" id="{a7983cf5-a164-4cfa-abee-9e1a721233c9}">
 		<property name="inputFormat">

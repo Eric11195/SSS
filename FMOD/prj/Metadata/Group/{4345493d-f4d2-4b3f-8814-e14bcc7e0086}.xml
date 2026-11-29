@@ -17,11 +17,13 @@
 	<object class="MixerBusEffectChain" id="{d1353e0a-635c-4e5b-bf81-65411473b46e}">
 		<relationship name="effects">
 			<destination>{23b6cacb-8ff1-42fa-a4e7-36134cad99e2}</destination>
+			<destination>{9cf6ceff-5e3b-472a-9547-9b539fa9ce71}</destination>
 			<destination>{cdc13357-3c20-4560-91dd-174520b13f42}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{007f3ec1-7e3f-4012-9690-faa6521a0361}" />
 	<object class="MixerBusFader" id="{23b6cacb-8ff1-42fa-a4e7-36134cad99e2}" />
+	<object class="Sidechain" id="{9cf6ceff-5e3b-472a-9547-9b539fa9ce71}" />
 	<object class="MixerSend" id="{cdc13357-3c20-4560-91dd-174520b13f42}">
 		<property name="inputFormat">
 			<value>2</value>

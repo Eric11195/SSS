@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{b44ec6f9-c8b1-4d9a-9e21-2af440794e27}">
+		<property name="name">
+			<value>fanatics-team-1</value>
+		</property>
+		<relationship name="folder">
+			<destination>{b66c3ef6-189e-4c27-a786-a1e6ee10794c}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{cea000e2-493f-423d-b341-220b2d988f07}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{cea000e2-493f-423d-b341-220b2d988f07}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
