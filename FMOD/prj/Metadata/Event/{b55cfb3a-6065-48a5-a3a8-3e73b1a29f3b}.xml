@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{b55cfb3a-6065-48a5-a3a8-3e73b1a29f3b}">
-		<property name="note" />
 		<property name="name">
 			<value>Ambience</value>
 		</property>
@@ -235,17 +234,14 @@
 		<property name="spawnQuantizationInterval">
 			<value>6</value>
 		</property>
-		<property name="spawnRate">
-			<value>75</value>
-		</property>
 		<property name="minimumScatterDistance">
 			<value>0</value>
 		</property>
 		<property name="maximumScatterDistance">
-			<value>4</value>
+			<value>0.900000036</value>
 		</property>
 		<property name="volumeRandomization">
-			<value>-6</value>
+			<value>-1</value>
 		</property>
 		<property name="pitchRandomization">
 			<value>1</value>
@@ -758,10 +754,10 @@
 	</object>
 	<object class="AutomationPoint" id="{4fcf9f67-e0a5-463e-8205-067266163066}">
 		<property name="position">
-			<value>0.70000000000000007</value>
+			<value>0.80000000000000004</value>
 		</property>
 		<property name="value">
-			<value>15</value>
+			<value>0</value>
 		</property>
 		<property name="curveShape">
 			<value>0.342478186</value>
