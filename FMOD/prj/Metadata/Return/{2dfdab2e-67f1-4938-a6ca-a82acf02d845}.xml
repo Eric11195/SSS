@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerReturn" id="{2dfdab2e-67f1-4938-a6ca-a82acf02d845}">
+		<property name="name">
+			<value>air-reverb</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{c8109e32-521b-4b69-85c6-07b5d4e946e7}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{bc8066b6-2bf1-456e-b994-fbf1bf57ca80}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{ef734dcf-a04c-4205-affa-b64b5c53256c}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{c8109e32-521b-4b69-85c6-07b5d4e946e7}">
+		<relationship name="effects">
+			<destination>{2f024195-7645-4f67-8145-be2807daad35}</destination>
+			<destination>{fc479f52-59af-47af-aba1-627cb633ae52}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{bc8066b6-2bf1-456e-b994-fbf1bf57ca80}" />
+	<object class="SFXReverbEffect" id="{2f024195-7645-4f67-8145-be2807daad35}">
+		<property name="earlyDelay">
+			<value>7</value>
+		</property>
+		<property name="lateDelay">
+			<value>11</value>
+		</property>
+		<property name="HFDecayRatio">
+			<value>67</value>
+		</property>
+		<property name="diffusion">
+			<value>50</value>
+		</property>
+		<property name="highCut">
+			<value>4050</value>
+		</property>
+		<property name="earlyLateMix">
+			<value>66</value>
+		</property>
+		<property name="wetLevel">
+			<value>-26</value>
+		</property>
+	</object>
+	<object class="MixerBusFader" id="{fc479f52-59af-47af-aba1-627cb633ae52}" />
+</objects>

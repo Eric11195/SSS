@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerReturn" id="{6093ef8d-708b-464f-abf4-e242ad177fd6}">
+		<property name="name">
+			<value>stadium-reverb-pa</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{602bdf5e-9106-4a50-b04f-e48b3b33b0ed}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{75f818c1-d35e-4838-938c-2ff715e13fd3}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{f6f70707-dd15-43ca-bfce-df491ca4e8a4}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{602bdf5e-9106-4a50-b04f-e48b3b33b0ed}">
+		<relationship name="effects">
+			<destination>{36115118-e7a5-4a9a-9a76-fab2a5450323}</destination>
+			<destination>{e915ee80-8cba-421f-aa9a-d94683d49809}</destination>
+			<destination>{045fb634-ca55-4de5-940a-b63ab36ff20f}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{75f818c1-d35e-4838-938c-2ff715e13fd3}" />
+	<object class="DelayEffect" id="{36115118-e7a5-4a9a-9a76-fab2a5450323}">
+		<property name="delay">
+			<value>130</value>
+		</property>
+		<property name="feedback">
+			<value>8</value>
+		</property>
+		<property name="level">
+			<value>-6</value>
+		</property>
+		<property name="dryLevel">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="SFXReverbEffect" id="{e915ee80-8cba-421f-aa9a-d94683d49809}">
+		<property name="decayTime">
+			<value>4300</value>
+		</property>
+		<property name="lateDelay">
+			<value>30</value>
+		</property>
+		<property name="HFDecayRatio">
+			<value>59</value>
+		</property>
+		<property name="highCut">
+			<value>5850</value>
+		</property>
+		<property name="earlyLateMix">
+			<value>64</value>
+		</property>
+		<property name="wetLevel">
+			<value>-11.6999998</value>
+		</property>
+	</object>
+	<object class="MixerBusFader" id="{045fb634-ca55-4de5-940a-b63ab36ff20f}" />
+</objects>
