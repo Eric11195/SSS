@@ -53,6 +53,9 @@ public sealed class PlayerController2D : MonoBehaviour
 
     private void playKickSound(float chargeRatio)
     {
+        if (!SoundManager.IsEventEnabled(kickEventPath))
+            return;
+
         FMOD.Studio.EventInstance bounceEvent = RuntimeManager.CreateInstance(kickEventPath);
         float volume = 1.0f;//0.5f+(chargeRatio*0.5f);
         FMOD.RESULT result = bounceEvent.setVolume(volume);

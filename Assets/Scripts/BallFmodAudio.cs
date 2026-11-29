@@ -40,6 +40,13 @@ public sealed class BallFmodAudio : MonoBehaviour
 
     public void UpdateAirTravel(float verticalVelocity)
     {
+        if (!SoundManager.IsEventEnabled(BallFlyEventPath))
+        {
+            isBallFlying = false;
+            StopBallFlyEvent();
+            return;
+        }
+
         bool shouldPlay = Mathf.Abs(verticalVelocity) > minYSpeedToFly;
         if (shouldPlay == isBallFlying)
             return;
@@ -56,6 +63,12 @@ public sealed class BallFmodAudio : MonoBehaviour
 
     public void UpdateRustling(float height, float verticalVelocity, float horizontalSpeed)
     {
+        if (!SoundManager.IsEventEnabled(BallRustlingEventPath))
+        {
+            PauseRustling();
+            return;
+        }
+
         bool isOnFloor = height <= minHeightToRustle && verticalVelocity < minYSpeedToRustle;
         float volume = isOnFloor
             ? Mathf.Clamp01((horizontalSpeed - minXSpeedToRustle) / Mathf.Max(0.01f, fullRustlingVolumeSpeed))
@@ -92,6 +105,9 @@ public sealed class BallFmodAudio : MonoBehaviour
 
     public void PlayBounce(float impactSpeed, Vector2? direction = null)
     {
+        if (!SoundManager.IsEventEnabled(BallBounceEventPath))
+            return;
+
         FMOD.Studio.EventInstance bounceEvent = RuntimeManager.CreateInstance(BallBounceEventPath);
         if (!bounceEvent.isValid())
         {
