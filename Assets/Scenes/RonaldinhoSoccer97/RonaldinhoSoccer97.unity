@@ -224,6 +224,10 @@ PrefabInstance:
       value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: OverrideMaxDistance
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: Params.Array.data[0].Value
       value: 0.1
       objectReference: {fileID: 0}
@@ -2161,6 +2165,10 @@ PrefabInstance:
       value: 0.0000005811453
       objectReference: {fileID: 0}
     - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: OverrideMaxDistance
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: Params.Array.data[0].Value
       value: 0.1
       objectReference: {fileID: 0}
@@ -2310,7 +2318,7 @@ MonoBehaviour:
   kickCooldown: 0.25
   maxKickChargeTime: 3
   minKickHeight: 0
-  maxKickHeight: 10
+  maxKickHeight: 11
   stepInterval: 0.32
   team: 1
 --- !u!50 &680754437
@@ -3437,7 +3445,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: OverrideMaxDistance
-      value: 10
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: Params.Array.data[0].Value
@@ -4277,7 +4285,7 @@ MonoBehaviour:
   kickCooldown: 0.25
   maxKickChargeTime: 3
   minKickHeight: 0
-  maxKickHeight: 10
+  maxKickHeight: 11
   stepInterval: 0.32
   team: 0
 --- !u!50 &1102626531
@@ -6651,7 +6659,7 @@ MonoBehaviour:
   groundDrag: 1.8
   maxHeight: 10
   minBallSize: 0.5
-  maxBallSize: 1.5
+  maxBallSize: 3.5
   gravity: 8
   airRestitution: 0.4
   playerInteractionHeight: 1
