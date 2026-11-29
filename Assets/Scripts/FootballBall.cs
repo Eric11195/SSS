@@ -97,7 +97,7 @@ public sealed class FootballBall : MonoBehaviour
                 }
             }
         }
-        ballFmodAudio.SetListenerHeight(height);
+        ballFmodAudio.SetListenerHeight(Mathf.Clamp(height, 0.0f, maxHeight));
         ballFmodAudio?.UpdateAirTravel(verticalVelocity);
         parameterSetter?.SetBallState(Position, height);
         if (groundImpactSpeed > 0f)
@@ -160,20 +160,21 @@ public sealed class FootballBall : MonoBehaviour
         body.linearVelocity = direction * force;
         height = 0f;
         verticalVelocity = Mathf.Sqrt(2f * gravity * Mathf.Max(0f, targetHeight));
+        // verticalVelocity = Mathf.Sqrt(2f * force * Mathf.Max(0f, targetHeight));
         wasGrounded = verticalVelocity <= 0f;
         parameterSetter?.SetBallState(Position, height);
         audioSystem?.PlayBallKick(team, force);
     }
 
-    public void Launch(Vector2 direction, float force, float launchHeight)
-    {
-        body.linearVelocity = direction * force;
-        height = Mathf.Max(height, launchHeight);
-        verticalVelocity = Mathf.Sqrt(2f * gravity * height);
-        wasGrounded = false;
-        parameterSetter?.SetBallState(Position, height);
-        audioSystem?.PlayBallKick(0, force);
-    }
+    // public void Launch(Vector2 direction, float force, float launchHeight)
+    // {
+    //     body.linearVelocity = direction * force;
+    //     height = Mathf.Max(height, launchHeight);
+    //     verticalVelocity = Mathf.Sqrt(2f * gravity * height);
+    //     wasGrounded = false;
+    //     parameterSetter?.SetBallState(Position, height);
+    //     audioSystem?.PlayBallKick(0, force);
+    // }
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
