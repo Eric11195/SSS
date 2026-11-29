@@ -72,6 +72,9 @@
 		<property name="priority">
 			<value>1</value>
 		</property>
+		<property name="maximumDistance">
+			<value>12</value>
+		</property>
 	</object>
 	<object class="MarkerTrack" id="{94cc3062-0796-4811-8c09-15e81373c26f}" />
 	<object class="GroupTrack" id="{d7271d77-fa61-413f-9ae2-7f31201d943a}">
@@ -221,13 +224,13 @@
 			<value>-0.25</value>
 		</property>
 		<property name="polyphony">
-			<value>2</value>
+			<value>1</value>
 		</property>
 		<property name="soundStealing">
 			<value>3</value>
 		</property>
-		<property name="minimumTimeBetweenSounds">
-			<value>100</value>
+		<property name="maximumTimeBetweenSounds">
+			<value>5000</value>
 		</property>
 		<property name="spawnQuantizationInterval">
 			<value>6</value>
@@ -290,10 +293,10 @@
 	</object>
 	<object class="SoundScatterer" id="{759936b3-e4e7-4dc3-be07-57a4225dd373}">
 		<property name="start">
-			<value>0.70000000000000007</value>
+			<value>0.80000000000000004</value>
 		</property>
 		<property name="length">
-			<value>0.29999999999999993</value>
+			<value>0.19999999999999996</value>
 		</property>
 		<property name="volume">
 			<value>1.5</value>
@@ -551,10 +554,13 @@
 	<object class="MixerBusFader" id="{ed3d9e23-cd1d-4e85-9f69-9a6d0b1a8b6e}" />
 	<object class="CompressorEffect" id="{b08302d5-e85c-4f66-9b04-d3aa24f1bac2}">
 		<property name="threshold">
-			<value>-18</value>
+			<value>-24</value>
 		</property>
 		<property name="ratio">
 			<value>3</value>
+		</property>
+		<property name="gain">
+			<value>-12</value>
 		</property>
 		<relationship name="sidechains">
 			<destination>{8fbd0f5d-ba9a-48b5-8f9d-9237982eac50}</destination>
@@ -562,7 +568,7 @@
 	</object>
 	<object class="CompressorEffect" id="{626aa1c4-d2dc-4ca7-867a-792fba91f8b7}">
 		<property name="threshold">
-			<value>-18</value>
+			<value>-24</value>
 		</property>
 		<property name="ratio">
 			<value>4</value>
@@ -618,7 +624,7 @@
 	</object>
 	<object class="PlayPercentage" id="{1b7686af-7283-48e8-aff3-0e75b8bfa440}">
 		<property name="percentage">
-			<value>60</value>
+			<value>70</value>
 		</property>
 		<relationship name="sound">
 			<destination>{7987a4c0-3860-447a-b13b-a6de81eff0d6}</destination>
@@ -628,13 +634,16 @@
 	<object class="Sidechain" id="{8fbd0f5d-ba9a-48b5-8f9d-9237982eac50}" />
 	<object class="CompressorEffect" id="{3a15d137-268b-4e41-92e3-37d2bca33d1c}">
 		<property name="threshold">
-			<value>-16</value>
+			<value>-24</value>
 		</property>
 		<property name="ratio">
 			<value>4</value>
 		</property>
 		<property name="releaseTime">
 			<value>300</value>
+		</property>
+		<property name="gain">
+			<value>-3</value>
 		</property>
 		<relationship name="sidechains">
 			<destination>{ded49d1f-b7fa-4566-bd2a-20e2b181b614}</destination>

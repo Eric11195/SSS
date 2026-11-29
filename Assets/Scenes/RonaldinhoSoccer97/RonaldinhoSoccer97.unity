@@ -221,11 +221,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: Params.Array.data[1].Value
-      value: 0.25
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: Params.Array.data[0].Value
-      value: 0.25
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: Params.Array.data[1].Value
@@ -3434,6 +3434,10 @@ PrefabInstance:
     - target: {fileID: 2631000293559683980, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0.0000005811453
+      objectReference: {fileID: 0}
+    - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: OverrideMaxDistance
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: Params.Array.data[0].Value
@@ -6844,7 +6848,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ParameterSetter
   tensionAreas:
   - center: {fileID: 415049647}
-    innerRadius: 2.5
+    innerRadius: 1.5
     outerRadius: 8.5
     curve:
       serializedVersion: 2
@@ -6871,7 +6875,7 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   - center: {fileID: 771609044}
-    innerRadius: 2.5
+    innerRadius: 1.5
     outerRadius: 8.5
     curve:
       serializedVersion: 2
@@ -8059,79 +8063,6 @@ Transform:
   - {fileID: 512856468}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &1408439670470259693
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 300423051902884642, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 300423051902884642, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: OverrideAttenuation
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 300423051902884642, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: OverrideMaxDistance
-      value: 20
-      objectReference: {fileID: 0}
-    - target: {fileID: 5189304268057322378, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5189304268057322378, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5189304268057322378, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5189304268057322378, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5189304268057322378, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5189304268057322378, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5189304268057322378, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5189304268057322378, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5189304268057322378, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5189304268057322378, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8985832851236803815, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_Name
-      value: standSpeaker
-      objectReference: {fileID: 0}
-    - target: {fileID: 8985832851236803815, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 4c53733cb255c6644b18fac9ff6bcac2, type: 3}
 --- !u!1001 &2123325436649792846
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8154,11 +8085,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: Params.Array.data[1].Value
-      value: 0.25
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: OverrideMaxDistance
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: Params.Array.data[0].Value
-      value: 0.25
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: Params.Array.data[1].Value
@@ -8218,7 +8153,6 @@ SceneRoots:
   - {fileID: 302846929}
   - {fileID: 2118577341}
   - {fileID: 1622868236}
-  - {fileID: 1408439670470259693}
   - {fileID: 1197113420}
   - {fileID: 67308603}
   - {fileID: 1884198}
