@@ -82,4 +82,95 @@ public class StandSoundLocator : MonoBehaviour
             emisor0.position = emisor1.position - (float)b * d.normalized;
         }
     }
+
+    // draw triangle border and 45 degree lines inside it up to the other side of the triangle
+    void DrawGizmosAreaTriangle(Vector3 v0, Vector3 v1, Vector3 v2, Color color, double separation)
+    {
+        if (separation <= 0.0 || double.IsNaN(separation) || double.IsInfinity(separation))
+            return;
+
+        Gizmos.color = color;
+        Gizmos.DrawLine(v0, v1);
+        Gizmos.DrawLine(v1, v2);
+        Gizmos.DrawLine(v2, v0);
+
+        Vector3 lineNormal = new Vector3(1f, -1f, 0f).normalized;
+        float projection0 = Vector3.Dot(v0, lineNormal);
+        float projection1 = Vector3.Dot(v1, lineNormal);
+        float projection2 = Vector3.Dot(v2, lineNormal);
+        float minimumProjection = Mathf.Min(projection0, projection1, projection2);
+        float maximumProjection = Mathf.Max(projection0, projection1, projection2);
+
+        for (double projection = minimumProjection + separation;
+             projection < maximumProjection;
+             projection += separation)
+        {
+            if (TryGetTriangleLineSegment(v0, v1, v2, lineNormal, (float)projection, out Vector3 start, out Vector3 end))
+                Gizmos.DrawLine(start, end);
+        }
+    }
+
+    static bool TryGetTriangleLineSegment(
+        Vector3 v0,
+        Vector3 v1,
+        Vector3 v2,
+        Vector3 lineNormal,
+        float projection,
+        out Vector3 start,
+        out Vector3 end)
+    {
+        const float epsilon = 0.00001f;
+        Vector3[] vertices = { v0, v1, v2 };
+        Vector3[] intersections = new Vector3[3];
+        int intersectionCount = 0;
+
+        for (int i = 0; i < vertices.Length; i++)
+        {
+            Vector3 current = vertices[i];
+            Vector3 next = vertices[(i + 1) % vertices.Length];
+            float currentDistance = Vector3.Dot(current, lineNormal) - projection;
+            float nextDistance = Vector3.Dot(next, lineNormal) - projection;
+
+            if (Mathf.Abs(currentDistance) <= epsilon)
+                AddUniqueIntersection(intersections, ref intersectionCount, current, epsilon);
+
+            if ((currentDistance < -epsilon && nextDistance > epsilon)
+                || (currentDistance > epsilon && nextDistance < -epsilon))
+            {
+                float t = currentDistance / (currentDistance - nextDistance);
+                AddUniqueIntersection(intersections, ref intersectionCount, Vector3.Lerp(current, next, t), epsilon);
+            }
+        }
+
+        if (intersectionCount < 2)
+        {
+            start = default;
+            end = default;
+            return false;
+        }
+
+        start = intersections[0];
+        end = intersections[1];
+        return true;
+    }
+
+    static void AddUniqueIntersection(Vector3[] intersections, ref int count, Vector3 point, float epsilon)
+    {
+        for (int i = 0; i < count; i++)
+        {
+            if ((intersections[i] - point).sqrMagnitude <= epsilon * epsilon)
+                return;
+        }
+
+        if (count < intersections.Length)
+            intersections[count++] = point;
+    }
+
+    void OnDrawGizmosSelected()
+    {
+        if (vertex == null || emisor0 == null || emisor1 == null)
+            return;
+
+        DrawGizmosAreaTriangle(vertex.position, emisor0.position, emisor1.position, Color.yellow, 0.5);
+    }
 }
