@@ -215,6 +215,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: Crowd Event Controller
       objectReference: {fileID: 0}
+    - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[0].Value
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[1].Value
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[0].Value
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[1].Value
+      value: 0.75
+      objectReference: {fileID: 0}
     - target: {fileID: 6649021784366954822, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -2144,6 +2160,22 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 0.0000005811453
       objectReference: {fileID: 0}
+    - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[0].Value
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[1].Value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[0].Value
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[1].Value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6649021784366954822, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -3402,6 +3434,22 @@ PrefabInstance:
     - target: {fileID: 2631000293559683980, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0.0000005811453
+      objectReference: {fileID: 0}
+    - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[0].Value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[1].Value
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[0].Value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[1].Value
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 6649021784366954822, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8099,6 +8147,22 @@ PrefabInstance:
     - target: {fileID: 2400485005837566699, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: m_Name
       value: Crowd Event Controller
+      objectReference: {fileID: 0}
+    - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[0].Value
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 5058745591077055310, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[1].Value
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[0].Value
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5098797962340397210, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
+      propertyPath: Params.Array.data[1].Value
+      value: 0.75
       objectReference: {fileID: 0}
     - target: {fileID: 6649021784366954822, guid: 0b15e1cde5e776c47a51acd36eb029b4, type: 3}
       propertyPath: m_LocalPosition.x

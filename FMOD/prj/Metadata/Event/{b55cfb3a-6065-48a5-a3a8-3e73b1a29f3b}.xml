@@ -551,7 +551,7 @@
 	<object class="MixerBusFader" id="{ed3d9e23-cd1d-4e85-9f69-9a6d0b1a8b6e}" />
 	<object class="CompressorEffect" id="{b08302d5-e85c-4f66-9b04-d3aa24f1bac2}">
 		<property name="threshold">
-			<value>-12</value>
+			<value>-18</value>
 		</property>
 		<property name="ratio">
 			<value>3</value>
@@ -628,7 +628,7 @@
 	<object class="Sidechain" id="{8fbd0f5d-ba9a-48b5-8f9d-9237982eac50}" />
 	<object class="CompressorEffect" id="{3a15d137-268b-4e41-92e3-37d2bca33d1c}">
 		<property name="threshold">
-			<value>-12</value>
+			<value>-16</value>
 		</property>
 		<property name="ratio">
 			<value>4</value>
