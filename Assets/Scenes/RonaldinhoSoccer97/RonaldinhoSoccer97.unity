@@ -5059,7 +5059,7 @@ MonoBehaviour:
   maxHeight: 10
   minBallSize: 0.5
   maxBallSize: 3.5
-  gravity: 8
+  gravity: 1.5
   airRestitution: 0.4
   playerInteractionHeight: 1
   height: 0
