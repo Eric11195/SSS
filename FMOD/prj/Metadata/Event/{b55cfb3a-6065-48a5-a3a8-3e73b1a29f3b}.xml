@@ -72,7 +72,7 @@
 			<value>1</value>
 		</property>
 		<property name="maximumDistance">
-			<value>12</value>
+			<value>25</value>
 		</property>
 	</object>
 	<object class="MarkerTrack" id="{94cc3062-0796-4811-8c09-15e81373c26f}" />
@@ -509,22 +509,25 @@
 	</object>
 	<object class="MixerBusFader" id="{ed3d9e23-cd1d-4e85-9f69-9a6d0b1a8b6e}" />
 	<object class="CompressorEffect" id="{b08302d5-e85c-4f66-9b04-d3aa24f1bac2}">
+		<property name="bypass">
+			<value>true</value>
+		</property>
 		<property name="threshold">
-			<value>-24</value>
+			<value>-16</value>
 		</property>
 		<property name="ratio">
 			<value>3</value>
-		</property>
-		<property name="gain">
-			<value>-12</value>
 		</property>
 		<relationship name="sidechains">
 			<destination>{8fbd0f5d-ba9a-48b5-8f9d-9237982eac50}</destination>
 		</relationship>
 	</object>
 	<object class="CompressorEffect" id="{626aa1c4-d2dc-4ca7-867a-792fba91f8b7}">
+		<property name="bypass">
+			<value>true</value>
+		</property>
 		<property name="threshold">
-			<value>-24</value>
+			<value>-18</value>
 		</property>
 		<property name="ratio">
 			<value>4</value>
@@ -542,8 +545,11 @@
 	<object class="MixerBusFader" id="{8ab88e28-c1d8-4574-8905-705b8f5668a8}" />
 	<object class="Sidechain" id="{8fbd0f5d-ba9a-48b5-8f9d-9237982eac50}" />
 	<object class="CompressorEffect" id="{3a15d137-268b-4e41-92e3-37d2bca33d1c}">
+		<property name="bypass">
+			<value>true</value>
+		</property>
 		<property name="threshold">
-			<value>-24</value>
+			<value>-16</value>
 		</property>
 		<property name="ratio">
 			<value>4</value>

@@ -5256,7 +5256,7 @@ MonoBehaviour:
   tensionAreas:
   - center: {fileID: 415049647}
     innerRadius: 1.5
-    outerRadius: 8.5
+    outerRadius: 10
     curve:
       serializedVersion: 2
       m_Curve:
@@ -5283,7 +5283,7 @@ MonoBehaviour:
       m_RotationOrder: 4
   - center: {fileID: 771609044}
     innerRadius: 1.5
-    outerRadius: 8.5
+    outerRadius: 10
     curve:
       serializedVersion: 2
       m_Curve:
