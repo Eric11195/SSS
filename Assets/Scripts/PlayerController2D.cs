@@ -51,7 +51,7 @@ public sealed class PlayerController2D : MonoBehaviour
         audioSystem = FindAnyObjectByType<GameAudioMock>();
     }
 
-    private void playKickSound(float chargeRatio, FootballBall ball)
+    private void playKickSound(FootballBall ball)
     {
         if (!SoundManager.IsEventEnabled(kickEventPath))
             return;
@@ -153,7 +153,7 @@ public sealed class PlayerController2D : MonoBehaviour
             minKickHeight,
             maxKickHeight,
             chargeRatio);
-        TryKick(targetHeight, chargeRatio);
+        TryKick(targetHeight);
         isChargingKick = false;
         kickChargeTime = 0f;
         ResetOutlineColor();
@@ -174,7 +174,7 @@ public sealed class PlayerController2D : MonoBehaviour
             outlineRenderer.color = originalOutlineColor;
     }
 
-    private void TryKick(float targetHeight, float chargeRatio)
+    private void TryKick(float targetHeight)
     {
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, kickRadius);
         for (int i = 0; i < hits.Length; i++)
@@ -189,9 +189,14 @@ public sealed class PlayerController2D : MonoBehaviour
 
             ball.Kick(direction.normalized, kickForce, (int)team, targetHeight);
             kickTimer = kickCooldown;
-            float realForce = 1; //targetHeight
-            playKickSound(realForce, ball);
             break;
         }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        FootballBall ball = collision.gameObject.GetComponent<FootballBall>();
+        if (ball != null)
+            playKickSound(ball);
     }
 }

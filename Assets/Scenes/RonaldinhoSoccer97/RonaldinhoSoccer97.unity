@@ -1156,12 +1156,12 @@ MonoBehaviour:
   ballKick: 1
   goalSfx: 1
   startRoundSfx: 1
-  miku: 1
-  space: 1
-  atmosphereBreak: 1
-  birds: 1
-  ambience: 1
-  backgroundHeightEffect: 1
+  miku: 0
+  space: 0
+  atmosphereBreak: 0
+  birds: 0
+  ambience: 0
+  backgroundHeightEffect: 0
 --- !u!1001 &406295323
 PrefabInstance:
   m_ObjectHideFlags: 0
