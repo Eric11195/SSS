@@ -51,7 +51,7 @@ public sealed class PlayerController2D : MonoBehaviour
         audioSystem = FindAnyObjectByType<GameAudioMock>();
     }
 
-    private void playKickSound(float chargeRatio)
+    private void playKickSound(FootballBall ball)
     {
         if (!SoundManager.IsEventEnabled(kickEventPath))
             return;
@@ -61,19 +61,20 @@ public sealed class PlayerController2D : MonoBehaviour
         FMOD.RESULT result = bounceEvent.setVolume(volume);
         if (result != FMOD.RESULT.OK)
         {
-            Debug.LogError($"Failed to set FMOD ball-bounce volume: {result}", this);
+            Debug.LogError($"Failed to set FMOD kick volume: {result}", this);
             bounceEvent.release();
             return;
         }
-        RuntimeManager.AttachInstanceToGameObject(bounceEvent, gameObject, body);
+        Transform audioTransform = ball.GetComponent<BallFmodAudio>().AudioTransform;
+        RuntimeManager.AttachInstanceToGameObject(bounceEvent, audioTransform.gameObject);
 
         result = bounceEvent.start();
         if (result != FMOD.RESULT.OK)
-            Debug.LogError($"Failed to start FMOD ball-bounce event: {result}", this);
+            Debug.LogError($"Failed to start FMOD kick event: {result}", this);
 
         result = bounceEvent.release();
         if (result != FMOD.RESULT.OK)
-            Debug.LogError($"Failed to release FMOD ball-bounce event: {result}", this);
+            Debug.LogError($"Failed to release FMOD kick event: {result}", this);
     }
 
     private void Update()
@@ -152,7 +153,7 @@ public sealed class PlayerController2D : MonoBehaviour
             minKickHeight,
             maxKickHeight,
             chargeRatio);
-        TryKick(targetHeight, chargeRatio);
+        TryKick(targetHeight);
         isChargingKick = false;
         kickChargeTime = 0f;
         ResetOutlineColor();
@@ -173,7 +174,7 @@ public sealed class PlayerController2D : MonoBehaviour
             outlineRenderer.color = originalOutlineColor;
     }
 
-    private void TryKick(float targetHeight, float chargeRatio)
+    private void TryKick(float targetHeight)
     {
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, kickRadius);
         for (int i = 0; i < hits.Length; i++)
@@ -188,8 +189,14 @@ public sealed class PlayerController2D : MonoBehaviour
 
             ball.Kick(direction.normalized, kickForce, (int)team, targetHeight);
             kickTimer = kickCooldown;
-            playKickSound(chargeRatio);
             break;
         }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        FootballBall ball = collision.gameObject.GetComponent<FootballBall>();
+        if (ball != null)
+            playKickSound(ball);
     }
 }
