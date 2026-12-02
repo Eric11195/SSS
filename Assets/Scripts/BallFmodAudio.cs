@@ -25,6 +25,8 @@ public sealed class BallFmodAudio : MonoBehaviour
     private bool isBallFlying;
     private bool isBallRustlingPaused = true;
 
+    public Transform AudioTransform => listener != null ? listener : transform;
+
     private void Awake()
     {
         body = GetComponent<Rigidbody2D>();

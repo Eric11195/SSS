@@ -51,7 +51,7 @@ public sealed class PlayerController2D : MonoBehaviour
         audioSystem = FindAnyObjectByType<GameAudioMock>();
     }
 
-    private void playKickSound(float chargeRatio)
+    private void playKickSound(float chargeRatio, FootballBall ball)
     {
         if (!SoundManager.IsEventEnabled(kickEventPath))
             return;
@@ -61,19 +61,20 @@ public sealed class PlayerController2D : MonoBehaviour
         FMOD.RESULT result = bounceEvent.setVolume(volume);
         if (result != FMOD.RESULT.OK)
         {
-            Debug.LogError($"Failed to set FMOD ball-bounce volume: {result}", this);
+            Debug.LogError($"Failed to set FMOD kick volume: {result}", this);
             bounceEvent.release();
             return;
         }
-        RuntimeManager.AttachInstanceToGameObject(bounceEvent, gameObject, body);
+        Transform audioTransform = ball.GetComponent<BallFmodAudio>().AudioTransform;
+        RuntimeManager.AttachInstanceToGameObject(bounceEvent, audioTransform.gameObject);
 
         result = bounceEvent.start();
         if (result != FMOD.RESULT.OK)
-            Debug.LogError($"Failed to start FMOD ball-bounce event: {result}", this);
+            Debug.LogError($"Failed to start FMOD kick event: {result}", this);
 
         result = bounceEvent.release();
         if (result != FMOD.RESULT.OK)
-            Debug.LogError($"Failed to release FMOD ball-bounce event: {result}", this);
+            Debug.LogError($"Failed to release FMOD kick event: {result}", this);
     }
 
     private void Update()
@@ -188,7 +189,8 @@ public sealed class PlayerController2D : MonoBehaviour
 
             ball.Kick(direction.normalized, kickForce, (int)team, targetHeight);
             kickTimer = kickCooldown;
-            playKickSound(chargeRatio);
+            float realForce = 1; //targetHeight
+            playKickSound(realForce, ball);
             break;
         }
     }
