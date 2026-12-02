@@ -267,7 +267,7 @@
 	</object>
 	<object class="PlayPercentage" id="{2575ca17-82b6-4c0f-84b2-e2294efc91d2}">
 		<property name="percentage">
-			<value>2</value>
+			<value>5</value>
 		</property>
 		<relationship name="sound">
 			<destination>{417f95fb-513e-410c-9007-a2c2c045456d}</destination>
@@ -275,7 +275,7 @@
 	</object>
 	<object class="PlayPercentage" id="{3cd93ef9-b26d-4286-a509-a906269bd1fe}">
 		<property name="percentage">
-			<value>2</value>
+			<value>5</value>
 		</property>
 		<relationship name="sound">
 			<destination>{27695b4f-5b0a-461b-81ae-e15005f8e53a}</destination>
@@ -323,6 +323,9 @@
 		</property>
 	</object>
 	<object class="SingleSound" id="{844d05d7-d89f-4161-9554-f716855ff647}">
+		<property name="volume">
+			<value>6</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{3cb7b69a-4aae-47e2-bf43-1b963c587e90}</destination>
 		</relationship>
@@ -339,7 +342,7 @@
 	</object>
 	<object class="PlayPercentage" id="{14416b92-68a5-4f49-9ec7-c20f32418fd7}">
 		<property name="percentage">
-			<value>2</value>
+			<value>5</value>
 		</property>
 		<relationship name="sound">
 			<destination>{4156b09f-6676-4d71-8456-e2c721271b90}</destination>
@@ -347,7 +350,7 @@
 	</object>
 	<object class="PlayPercentage" id="{1fac1173-9fbc-4852-af28-d44b686db99f}">
 		<property name="percentage">
-			<value>2</value>
+			<value>5</value>
 		</property>
 		<relationship name="sound">
 			<destination>{ff374647-3f08-475c-992b-028152593ebf}</destination>
@@ -375,6 +378,7 @@
 	<object class="MixerBusEffectChain" id="{eba8ad2e-2e08-4fb5-89e3-6084038b6e1c}">
 		<relationship name="effects">
 			<destination>{7c5068a2-25b6-4c57-adff-e3cf5b915083}</destination>
+			<destination>{e6d29652-7b0d-4fc4-a452-9c14bf41a410}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{94dd4b3d-e996-4869-9564-e765e0aea35e}" />
@@ -417,6 +421,11 @@
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{7c5068a2-25b6-4c57-adff-e3cf5b915083}" />
+	<object class="ThreeEQEffect" id="{e6d29652-7b0d-4fc4-a452-9c14bf41a410}">
+		<property name="lowGain">
+			<value>-6</value>
+		</property>
+	</object>
 	<object class="AutomationPoint" id="{f7a2d040-52b9-43a7-bd15-4c50d26334f6}">
 		<property name="position">
 			<value>0</value>
@@ -478,7 +487,7 @@
 			<value>1</value>
 		</property>
 		<property name="value">
-			<value>0</value>
+			<value>10</value>
 		</property>
 	</object>
 </objects>

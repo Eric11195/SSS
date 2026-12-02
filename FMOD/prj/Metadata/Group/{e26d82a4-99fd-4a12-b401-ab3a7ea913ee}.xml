@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="MixerGroup" id="{e26d82a4-99fd-4a12-b401-ab3a7ea913ee}">
+		<property name="volume">
+			<value>-9</value>
+		</property>
 		<property name="name">
 			<value>stands</value>
 		</property>

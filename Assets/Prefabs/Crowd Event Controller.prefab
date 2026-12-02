@@ -135,7 +135,7 @@ MonoBehaviour:
       data2: 0
   OverrideAttenuation: 0
   OverrideMinDistance: 1
-  OverrideMaxDistance: 20
+  OverrideMaxDistance: 25
 --- !u!114 &7939033973534800500
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -430,7 +430,7 @@ MonoBehaviour:
       data2: 0
   OverrideAttenuation: 0
   OverrideMinDistance: 1
-  OverrideMaxDistance: 12
+  OverrideMaxDistance: 25
 --- !u!114 &2298477768630208440
 MonoBehaviour:
   m_ObjectHideFlags: 0
